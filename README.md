@@ -178,3 +178,7 @@ IntersectionObserver fallback, and the project visuals simply appear in their fi
 
 The site is static, so any static host works: GitHub Pages, Netlify, Vercel or Cloudflare Pages.
 For GitHub Pages, publish from the repository root on the `main` branch; `index.html` is the entry point.
+
+## Maintainer
+
+Maintained by [Syeda Mahjabin Proma](https://github.com/Syeda-Mahjabin-Proma).
